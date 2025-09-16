@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+body>div{
+display: flex;
+width: 100%;
+
+}
+body>div:first-of-type{
+    background-color: rgb(103, 18, 114);
+    height: 10vh;
+    width: 100vw;
+    align-items: center;
+    margin-bottom: 5px;
+    
+}
+body>div:first-of-type>div{
+    background-color: aqua;
+    width: 6vw ;
+    height: 50%;
+    margin-left: 10px ;
+}
+body>div:first-of-type>div:first-of-type{
+    margin-left: 5vw ;
+}
+body>div:last-of-type{
+    flex-wrap: wrap;
+    gap: 5px;
+    width: 90vw;
+    height: 80vh ;
+    margin: auto;
+}
+
+body>div:last-of-type>div:nth-of-type(2){
+    background-color: yellow;
+    width: 66%;
+    height: 90%;
+}
+body>div:last-of-type>div:first-of-type{
+    background-color: green;
+    width: 33%;
+}
+body>div:last-of-type>div:nth-of-type(3){
+    background-color: grey;
+    height: 10%;
+    width: 100%;
+}
